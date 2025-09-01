@@ -1,1 +1,227 @@
 @import "tailwindcss";
+
+/* Custom responsive styles */
+@media (max-width: 640px) {
+  /* Mobile-specific optimizations */
+  .featured-text {
+    left: 5% !important;
+    max-width: 90% !important;
+  }
+  
+  /* Ensure proper spacing on mobile */
+  .main-content {
+    padding-bottom: 6rem;
+  }
+  
+  /* Mobile grid adjustments */
+  .mobile-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+}
+
+/* Tablet optimizations */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .tablet-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #18181C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #52525b;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #71717a;
+}
+
+/* Ensure proper touch targets on mobile
+button, 
+input[type="range"], 
+a {
+  min-height: 44px;
+  min-width: 44px;
+} */
+
+
+
+/* Mobile menu animations */
+.mobile-menu-enter {
+  transform: translateX(-100%);
+  opacity: 0;
+}
+
+.mobile-menu-enter-active {
+  transform: translateX(0);
+  opacity: 1;
+  transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+}
+
+.mobile-menu-exit {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.mobile-menu-exit-active {
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: transform 0.3s ease-in, opacity 0.3s ease-in;
+}
+
+/* Responsive text sizing utilities */
+.text-responsive-xs {
+  font-size: clamp(0.75rem, 2vw, 0.875rem);
+}
+
+.text-responsive-sm {
+  font-size: clamp(0.875rem, 2.5vw, 1rem);
+}
+
+.text-responsive-base {
+  font-size: clamp(1rem, 3vw, 1.125rem);
+}
+
+.text-responsive-lg {
+  font-size: clamp(1.125rem, 3.5vw, 1.25rem);
+}
+
+.text-responsive-xl {
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+}
+
+/* Responsive spacing utilities */
+.space-responsive {
+  padding: clamp(1rem, 3vw, 2rem);
+  margin: clamp(0.5rem, 2vw, 1rem);
+}
+
+/* Mobile-first grid system */
+.grid-responsive {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+/* Touch-friendly button styles */
+.touch-button {
+  padding: 0.75rem 1rem;
+  min-height: 44px;
+  min-width: 44px;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.touch-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.touch-button:active {
+  transform: translateY(0);
+}
+
+/* Mobile navigation styles */
+.mobile-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  z-index: 50;
+}
+
+/* Responsive image container */
+.img-responsive {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+/* Mobile-friendly form elements */
+.form-mobile {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.75rem;
+  font-size: 16px; /* Prevents zoom on iOS */
+}
+
+/* Responsive card layouts */
+.card-responsive {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 2vw, 1.5rem);
+  border-radius: clamp(0.5rem, 1.5vw, 1rem);
+}
+
+/* Mobile-optimized sidebar */
+.sidebar-mobile {
+  width: 100%;
+  max-width: 280px;
+  height: 100vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Responsive footer player */
+.footer-player-mobile {
+  height: clamp(4rem, 12vw, 5rem);
+  padding: clamp(0.5rem, 2vw, 1rem);
+}
+
+/* Mobile search optimization */
+.search-mobile {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+/* Responsive featured section */
+.featured-mobile {
+  min-height: clamp(200px, 40vw, 400px);
+  padding: clamp(1rem, 3vw, 2rem);
+}
+
+/* Mobile grid system */
+.mobile-grid-1 { grid-template-columns: 1fr; }
+.mobile-grid-2 { grid-template-columns: repeat(2, 1fr); }
+.mobile-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.mobile-grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+@media (min-width: 640px) {
+  .mobile-grid-1 { grid-template-columns: repeat(2, 1fr); }
+  .mobile-grid-2 { grid-template-columns: repeat(3, 1fr); }
+  .mobile-grid-3 { grid-template-columns: repeat(4, 1fr); }
+  .mobile-grid-4 { grid-template-columns: repeat(5, 1fr); }
+}
+
+@media (min-width: 768px) {
+  .mobile-grid-1 { grid-template-columns: repeat(3, 1fr); }
+  .mobile-grid-2 { grid-template-columns: repeat(4, 1fr); }
+  .mobile-grid-3 { grid-template-columns: repeat(5, 1fr); }
+  .mobile-grid-4 { grid-template-columns: repeat(6, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .mobile-grid-1 { grid-template-columns: repeat(4, 1fr); }
+  .mobile-grid-2 { grid-template-columns: repeat(5, 1fr); }
+  .mobile-grid-3 { grid-template-columns: repeat(6, 1fr); }
+  .mobile-grid-4 { grid-template-columns: repeat(7, 1fr); }
+}
