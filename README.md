@@ -72,7 +72,7 @@ Start the server
 
 
 ```bash
-  deploy link - https://reactjs-assignment-arsalan.netlify.app/
+  deploy link - issue??
 ```
 
 
