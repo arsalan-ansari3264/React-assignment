@@ -100,6 +100,10 @@ Start the server
 ---
 
 ## 📸 Screenshots  
+<img width="1568" height="836" alt="image" src="https://github.com/user-attachments/assets/cab8199a-af89-4172-86c0-f80f0569db81" />
+<img width="1915" height="867" alt="image" src="https://github.com/user-attachments/assets/564cd455-7927-4e29-8aa6-778ec0a2b8a9" />
+
+<img width="710" height="875" alt="image" src="https://github.com/user-attachments/assets/e7489739-fe18-4beb-9299-5fa5789f5c82" />
 
 
 
