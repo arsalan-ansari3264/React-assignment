@@ -2,31 +2,31 @@ import React, { useState } from "react";
 import { RxCross1 } from "react-icons/rx";
 import { CiSearch } from "react-icons/ci";
 
-const Input = () => {
+const Input = ({ handleSearch,searchTerm,setSearchTerm }) => {
   const [value, setValue] = useState("");
 
   return (
     <div className="relative w-[400px]">
       <form
-        onSubmit={(e) => e.preventDefault()}
+        onSubmit={handleSearch}
         className="relative flex items-center w-full gap-2"
       >
         {/* Search Icon */}
         <span className="absolute text-gray-400 left-4 ">
-          <CiSearch size={'1.2rem'}/>
+          <CiSearch size={"1.2rem"} />
         </span>
 
         {/* Input */}
         <input
           type="text"
-          placeholder="Search..."
-          value={value}
-          onChange={(e) => setValue(e.target.value)}
-          className="w-full h-10 pl-10 pr-8 text-sm text-white bg-[#18181C] placeholder-gray-400 transition rounded-full peer focus:outline-none focus:ring-2 focus:ring-zinc-600 focus:bg-transparent"
+          value={searchTerm}
+          onChange={(e) => setSearchTerm(e.target.value)}
+          placeholder="Search artist or album..."
+          className="w-full h-10 pl-10 pr-8 text-sm text-white bg-[#18181C] placeholder-gray-400 transition rounded-full peer focus:outline-none focus:ring-1 focus:ring-zinc-600 focus:bg-transparent"
         />
 
         {/* Fancy background (behind input) */}
-        <div className="absolute inset-0 rounded-full bg-[#18181C] shadow-md peer-focus:border peer-focus:border-gray-500 peer-focus:bg-transparent -z-10"></div>
+        <div className="absolute inset-0 rounded-full bg-[#18181C] shadow-md peer-focus:border-[0.5px] peer-focus:border-gray-500 peer-focus:bg-transparent -z-10"></div>
 
         {/* Close Button (shows only when typing) */}
         {value && (
@@ -35,7 +35,7 @@ const Input = () => {
             onClick={() => setValue("")}
             className="absolute flex items-center justify-center w-5 h-5 text-gray-400 rounded-full right-3"
           >
-            <RxCross1  />
+            <RxCross1 />
           </button>
         )}
       </form>

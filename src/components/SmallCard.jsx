@@ -4,7 +4,7 @@ import { BsThreeDotsVertical } from "react-icons/bs";
 import cover from "../assets/cover.jpg";
 const SmallCard = () => {
   return (
-    <div className="w-[30%] flex h-1/5 border items-center justify-between px-1 cursor-pointer py-1 rounded-xl">
+    <div className="w-[30%] flex h-1/5 border-[0.5px] hover:bg-zinc-900 border-zinc-600 items-center justify-between px-1 cursor-pointer py-1 rounded-xl">
       <div className="profile flex items-center space-x-2">
         <img
           src={cover}
@@ -13,11 +13,11 @@ const SmallCard = () => {
         />
         <div className="song-info">
           <p className="text-sm">Song Name</p>
-          <p className="text-xs">Artist Name</p>
+          <p className="text-xs text-gray-400">Artist Name</p>
         </div>
       </div>
 
-      <div className="options">
+      <div className="options text-zinc-700">
         <BsThreeDotsVertical />
       </div>
     </div>
